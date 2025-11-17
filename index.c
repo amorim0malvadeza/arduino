@@ -19,3 +19,5 @@ Serial.println(valorLDR); // Imprime o valor em uma nova linha
 delay(200); // Pausa
 
 }
+
+https://wokwi.com/projects/447914260456583169
