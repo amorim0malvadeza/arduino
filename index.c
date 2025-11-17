@@ -1,4 +1,4 @@
-constint PINO_LDR = A0; //Define o pino
+const int PINO_LDR = A0; //Define o pino
 
 int valorLDR = 0; // Armazena valor pelo sensor ldr
 
@@ -20,4 +20,4 @@ delay(200); // Pausa
 
 }
 
-https://wokwi.com/projects/447914260456583169
+//https://wokwi.com/projects/447914260456583169
